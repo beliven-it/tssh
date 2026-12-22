@@ -21,7 +21,6 @@ brews:
     license: "MIT"
     dependencies:
       - name: fzf
-      - name: teleport
   -
     name: tssh
     repository:
@@ -37,4 +36,3 @@ brews:
     license: "MIT"
     dependencies:
       - name: fzf
-      - name: teleport
