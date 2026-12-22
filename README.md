@@ -50,9 +50,9 @@ fzf_options: "-i"
 # Admin users can be identifier by a role.
 # For security reasons this role is default set to empty.
 # If you are a admin user, set these values below.
-# 
-# When a user have the role declared the system force the 
-# user to connect with a specific privileged user defined by 
+#
+# When a user have the role declared the system force the
+# user to connect with a specific privileged user defined by
 # the admin_user variable.
 #
 # example:
@@ -67,7 +67,7 @@ admin_role: "<YOUR PRIVILEGED ROLE IDENTIFIER>"
 
 # TSSH Easily allow to login or logout into the cluster.
 # compile the following values for handle login actions.
-teleport_proxy: "teleport.domain.com" 
+teleport_proxy: "teleport.domain.com"
 teleport_user: "my_user"
 
 # If you need to use the passwordless feature by default you can enable with this setting
@@ -90,7 +90,7 @@ Run `./tssh` inside the folder to test the CLI.
 
 ## Use as normal SFTP, SSH and other services
 
-You can also use as normal behavior. 
+You can also use as normal behavior.
 
 ## Have found a bug?
 
