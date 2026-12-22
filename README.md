@@ -17,6 +17,8 @@ This CLI is just a wrapper around `tsh` command provided by Goteleport applicati
 
 ## Install
 
+`tssh` needs `tsh` in the `PATH`, with the same major as your Teleport cluster. Install it with the upstream Teleport package (the `teleport-suite` cask or the `teleport` formula, both on the latest major) or with a Beliven cask pinned to a major, such as `brew install --cask beliven-it/tap/teleport-suite@19`.
+
 Add Homebrew Beliven tap with:
 
 ```bash
